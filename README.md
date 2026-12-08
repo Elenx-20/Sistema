@@ -1,6 +1,6 @@
 # Tienda de Ropa POS
 
-¡Hola, profesor! Le comparto el repositorio de mi proyecto **Tienda de Ropa POS**, desarrollado en Java / JavaFX con Maven y Apache NetBeans. A continuación encontrará las instrucciones y credenciales de prueba para ingresar y revisar el sistema.
+¡Hola profesor! Le comparto el repositorio de mi proyecto **Tienda de Ropa POS**, desarrollado en Java / JavaFX con Maven y Apache NetBeans. A continuación encontrará las instrucciones y credenciales de prueba para ingresar y revisar el sistema.
 
 ## Ubicación del proyecto
 La carpeta principal del proyecto se encuentra en `TiendaRopa - copia/`.
