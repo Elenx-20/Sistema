@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.CheckBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="580.0" prefWidth="980.0" stylesheets="@estilos.css" xmlns="http://javafx.com/javafx/27.0.1.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.mycompany.tiendaropa.PrimaryController">
+   <children>
+      <!-- Barra superior de navegación -->
+      <Button layoutX="20.0" layoutY="28.0" mnemonicParsing="false" onAction="#btnNuevaVenta" prefHeight="32.0" prefWidth="145.0" text="🧾 F1: Nueva Venta" />
+      <Button layoutX="173.0" layoutY="28.0" mnemonicParsing="false" onAction="#btnBuscarPrenda" prefHeight="32.0" prefWidth="155.0" styleClass="btn-buscar" text="🔎 F2: Buscar Prenda" />
+      <Button fx:id="btnInventario" layoutX="336.0" layoutY="28.0" mnemonicParsing="false" onAction="#btnInventario" prefHeight="32.0" prefWidth="135.0" styleClass="btn-inventario" text="📦 F3: Inventario" />
+      <Button layoutX="479.0" layoutY="28.0" mnemonicParsing="false" onAction="#btnCorteCaja" prefHeight="32.0" prefWidth="135.0" styleClass="btn-corte" text="💵 F4: Corte Caja" />
+      <Button layoutX="622.0" layoutY="28.0" mnemonicParsing="false" onAction="#btnCerrarSesion" prefHeight="32.0" prefWidth="130.0" styleClass="btn-peligro" text="🚪 Cerrar Sesión" />
+
+      <!-- Captura rápida de prenda -->
+      <Label layoutX="25.0" layoutY="88.0" text="🏷️ SKU:" />
+      <TextField fx:id="txtSku" layoutX="85.0" layoutY="84.0" prefWidth="175.0" promptText="Ej. P-101" />
+      
+      <Label layoutX="272.0" layoutY="88.0" text="Cant:" />
+      <TextField fx:id="txtCantidad" layoutX="310.0" layoutY="84.0" prefWidth="58.0" text="1" />
+      <Button layoutX="376.0" layoutY="84.0" mnemonicParsing="false" onAction="#btnSumarCantidad" prefWidth="42.0" styleClass="btn-secundario" text="➕" />
+      <Button layoutX="426.0" layoutY="84.0" mnemonicParsing="false" onAction="#btnAgregar" prefWidth="165.0" text="🛒 Agregar al Ticket" />
+
+      <!-- Tabla del carrito de compras -->
+      <TableView fx:id="tabCarrito" layoutX="25.0" layoutY="130.0" prefHeight="350.0" prefWidth="610.0">
+         <columns>
+            <TableColumn fx:id="colSku" prefWidth="85.0" text="SKU" />
+            <TableColumn fx:id="colPrenda" prefWidth="235.0" text="Prenda / Talla" />
+            <TableColumn fx:id="colPrecio" prefWidth="95.0" text="Precio" />
+            <TableColumn fx:id="colCant" prefWidth="80.0" text="Cant" />
+            <TableColumn fx:id="colSubtotal" prefWidth="112.0" text="Subtotal" />
+         </columns>
+      </TableView>
+
+      <!-- Botones de edición del carrito -->
+      <Button layoutX="25.0" layoutY="495.0" mnemonicParsing="false" onAction="#btnEditar" prefWidth="185.0" styleClass="btn-secundario" text="✏️ Editar Cantidad" />
+      <Button layoutX="450.0" layoutY="495.0" mnemonicParsing="false" onAction="#btnEliminar" prefWidth="185.0" styleClass="btn-peligro" text="🗑️ Quitar Prenda" />
+
+      <!-- Panel derecho: Resumen y Cobro -->
+      <Label layoutX="765.0" layoutY="30.0" styleClass="titulo-pantalla" text="RESUMEN DE VENTA">
+         <font>
+            <Font name="System Bold" size="16.0" />
+         </font>
+      </Label>
+      <Label fx:id="lblTicket" layoutX="765.0" layoutY="65.0" styleClass="subtitulo" text="🧾 TICKET: #0001" />
+      
+      <Label layoutX="765.0" layoutY="105.0" text="TOTAL A PAGAR:" />
+      <Label fx:id="lblTotal" layoutX="765.0" layoutY="125.0" prefHeight="45.0" prefWidth="195.0" styleClass="total-venta" text="\$0.00">
+         <font>
+            <Font name="System Bold" size="28.0" />
+         </font>
+      </Label>
+
+      <Label layoutX="765.0" layoutY="190.0" text="Pago con:" />
+      <TextField fx:id="txtPago" layoutX="765.0" layoutY="212.0" prefWidth="190.0" promptText="0.00" />
+
+      <Label layoutX="765.0" layoutY="255.0" text="Cambio:" />
+      <Label fx:id="lblCambio" layoutX="765.0" layoutY="275.0" styleClass="cambio-venta" text="\$0.00">
+         <font>
+            <Font name="System Bold" size="18.0" />
+         </font>
+      </Label>
+
+      <CheckBox fx:id="chkTicketPDF" layoutX="765.0" layoutY="325.0" mnemonicParsing="false" selected="true" text="📄 Imprimir Ticket PDF" />
+      
+      <Button layoutX="765.0" layoutY="365.0" mnemonicParsing="false" onAction="#btnCobrar" prefHeight="45.0" prefWidth="190.0" styleClass="btn-cobrar" text="✅ COBRAR (F12)">
+         <font>
+            <Font name="System Bold" size="14.0" />
+         </font>
+      </Button>
+      <Button layoutX="765.0" layoutY="425.0" mnemonicParsing="false" onAction="#btnCancelar" prefWidth="190.0" styleClass="btn-peligro" text="❌ Cancelar Venta" />
+
+      <!-- Barra de estado inferior -->
+      <Label fx:id="lblInfo" layoutX="25.0" layoutY="545.0" styleClass="subtitulo" text="👤 Mostrador | 📅 --/--/---- | 📌 Listo" />
+   </children>
+</AnchorPane>

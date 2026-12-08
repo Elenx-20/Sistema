@@ -1,0 +1,131 @@
+.root {
+    -fx-background-color: #09090b;
+    -fx-text-fill: #f4f4f5;
+}
+
+.label {
+    -fx-text-fill: #f4f4f5;
+}
+
+/* Campos de texto y áreas oscuras sin borde gris */
+.text-field, .text-area {
+    -fx-background-color: #18181b;
+    -fx-text-fill: #ffffff;
+    -fx-prompt-text-fill: #a1a1aa;
+    -fx-background-radius: 6;
+    -fx-border-width: 0;
+    -fx-padding: 6 10 6 10;
+}
+
+.text-field:focused, .text-area:focused {
+    -fx-background-color: #1f1f23;
+    -fx-border-color: #3b82f6;
+    -fx-border-width: 1;
+    -fx-border-radius: 6;
+}
+
+/* Tablas sin borde gris y encabezados oscuros */
+.table-view {
+    -fx-background-color: #111114;
+    -fx-control-inner-background: #111114;
+    -fx-table-cell-border-color: transparent;
+    -fx-border-width: 0;
+    -fx-background-radius: 6;
+}
+
+.table-view .column-header-background {
+    -fx-background-color: #27272a;
+}
+
+.table-view .column-header,
+.table-view .filler {
+    -fx-background-color: #27272a;
+    -fx-border-width: 0;
+}
+
+.table-view .column-header .label {
+    -fx-text-fill: #ffffff;
+    -fx-font-weight: bold;
+}
+
+.table-view .table-cell {
+    -fx-text-fill: #f4f4f5;
+}
+
+.table-row-cell:selected {
+    -fx-background-color: #0284c7;
+}
+
+.table-row-cell:selected .text {
+    -fx-fill: #ffffff;
+}
+
+/* Botones con color y sin borde gris */
+.button {
+    -fx-background-color: #2563eb;
+    -fx-text-fill: #ffffff;
+    -fx-font-weight: bold;
+    -fx-background-radius: 6;
+    -fx-border-width: 0;
+    -fx-cursor: hand;
+}
+
+.button:hover {
+    -fx-background-color: #1d4ed8;
+}
+
+.btn-buscar {
+    -fx-background-color: #0ea5e9;
+    -fx-text-fill: #ffffff;
+}
+.btn-buscar:hover {
+    -fx-background-color: #0284c7;
+}
+
+.btn-inventario {
+    -fx-background-color: #8b5cf6;
+    -fx-text-fill: #ffffff;
+}
+.btn-inventario:hover {
+    -fx-background-color: #7c3aed;
+}
+
+.btn-corte {
+    -fx-background-color: #f59e0b;
+    -fx-text-fill: #111827;
+}
+.btn-corte:hover {
+    -fx-background-color: #d97706;
+}
+
+.btn-secundario {
+    -fx-background-color: #3f3f46;
+    -fx-text-fill: #ffffff;
+}
+.btn-secundario:hover {
+    -fx-background-color: #52525b;
+}
+
+.btn-cobrar {
+    -fx-background-color: #22c55e;
+    -fx-text-fill: #052e16;
+}
+.btn-cobrar:hover {
+    -fx-background-color: #16a34a;
+}
+
+.btn-peligro {
+    -fx-background-color: #ef4444;
+    -fx-text-fill: #ffffff;
+}
+.btn-peligro:hover {
+    -fx-background-color: #dc2626;
+}
+
+.total-venta {
+    -fx-text-fill: #22c55e;
+}
+
+.cambio-venta {
+    -fx-text-fill: #38bdf8;
+}
